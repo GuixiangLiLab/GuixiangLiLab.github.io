@@ -18,6 +18,23 @@ export interface Publication {
 
 export const publications: Publication[] = [
   {
+    id: "pnas-2026-ionic-sams",
+    year: 2026,
+    href: "https://doi.org/10.1073/pnas.2622549123",
+    img: "",
+    title: {
+      en: "Design of ionic self-assembled monolayers suppressing proton release to mitigate proton-based degradation of perovskite solar cells",
+      zh: "Design of ionic self-assembled monolayers suppressing proton release to mitigate proton-based degradation of perovskite solar cells<br/>（设计抑制质子释放的离子型自组装单分子层，减缓质子诱导的钙钛矿太阳能电池降解）"
+    },
+    authorsHtml: {
+      en: `Shun Tian#, Lianghui Li#, Binbin Zhou, Anastasia A. Floris, Xu Zhang, Weilun Du, Xiao-Xu Liu, Zhaofu Fei*, Matthew C. Risi, Peter Uhd Jepsen, Zonglong Zhu, <span class="bold">Guixiang Li*</span>, Mohammad Khaja Nazeeruddin*, Paul J. Dyson*`,
+      zh: `Shun Tian#, Lianghui Li#, Binbin Zhou, Anastasia A. Floris, Xu Zhang(张旭), Weilun Du, Xiao-Xu Liu, Zhaofu Fei*, Matthew C. Risi, Peter Uhd Jepsen, Zonglong Zhu, <span class="bold">Guixiang Li*(李桂香*)</span>, Mohammad Khaja Nazeeruddin*, Paul J. Dyson*`
+    },
+    venue: { en: "Proceedings of the National Academy of Sciences (PNAS) (2026)", zh: "Proceedings of the National Academy of Sciences（PNAS）（2026）" },
+    doi: "10.1073/pnas.2622549123",
+    selected: false
+  },
+  {
     id: "nree-2026-system-level-ai",
     year: 2026,
     href: "https://doi.org/10.1038/s44287-026-00332-4",

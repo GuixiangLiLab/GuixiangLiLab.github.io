@@ -24,6 +24,16 @@ function sortByDateDesc(a: NewsItem, b: NewsItem) {
 
 export const news: NewsItem[] = [
   {
+    id: "2026-11-25-lgx-pnas",
+    slug: "2026-11-25-lgx-pnas",
+    cover: "/img/News/20261125_lgx_pnas/figure-1.png",
+    title: {
+      en: "Academic News | PNAS: Ionic SAMs Improve the Stability of Perovskite Solar Cells",
+      zh: "学术动态 | PNAS：课题组合作报道离子型 SAMs 提升钙钛矿电池稳定性"
+    },
+    date: "2026.11.25"
+  },
+  {
     id: "2026-10-11-achievement",
     slug: "2026-10-11-achievement",
     cover: "/img/News/20261011_achievement/cover.jpg",
