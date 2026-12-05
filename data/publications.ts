@@ -35,6 +35,23 @@ export const publications: Publication[] = [
     selected: false
   },
   {
+    id: "jcis-2026-ethanol-oxidation",
+    year: 2026,
+    href: "https://doi.org/10.1016/j.jcis.2026.141849",
+    img: "",
+    title: {
+      en: "Corrosion-driven interfacial reconstruction enables selective two-carbon ethanol oxidation at industrial current density",
+      zh: "Corrosion-driven interfacial reconstruction enables selective two-carbon ethanol oxidation at industrial current density<br/>（腐蚀驱动的界面重构使乙醇在工业电流密度下沿 C₂ 路径选择性氧化）"
+    },
+    authorsHtml: {
+      en: `Siwei Cheng, Junli Wang, Xiancai Yu, Yunpeng Wang, Nan Li, Xuanbing Wang, Saiyi Zhang, Danni Yu, Yuantao Yang, Zhengchao Zhu, Linjing Yang*, Jeongwon Kim*, <span class="bold">Guixiang Li*</span>, Ruidong Xu*`,
+      zh: `Siwei Cheng, Junli Wang, Xiancai Yu, Yunpeng Wang, Nan Li, Xuanbing Wang, Saiyi Zhang, Danni Yu, Yuantao Yang, Zhengchao Zhu, Linjing Yang*, Jeongwon Kim*, <span class="bold">Guixiang Li*(李桂香*)</span>, Ruidong Xu*`
+    },
+    venue: { en: "Journal of Colloid and Interface Science (2026)", zh: "Journal of Colloid and Interface Science（2026）" },
+    doi: "10.1016/j.jcis.2026.141849",
+    selected: false
+  },
+  {
     id: "nree-2026-system-level-ai",
     year: 2026,
     href: "https://doi.org/10.1038/s44287-026-00332-4",
