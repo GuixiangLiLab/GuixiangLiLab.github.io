@@ -68,6 +68,13 @@ export const members: Member[] = [
     name: { en: "Shaoqiang Wang", zh: "王少强" },
   },
   {
+    id: "xuefei-wang",
+    group: "phd",
+    slug: "wangxuefei",
+    img: "/img/Members/wangxuefei.jpg",
+    name: { en: "Xuefei Wang", zh: "王雪飞" },
+  },
+  {
     id: "xu-zhang",
     group: "phd",
     slug: "zhangxu",

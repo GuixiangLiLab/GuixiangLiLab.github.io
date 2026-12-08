@@ -41,6 +41,56 @@ export interface MemberDetail {
  */
 export const memberDetails: Record<string, MemberDetail> = {
 
+  wangxuefei: {
+    slug: "wangxuefei",
+    portrait: "/img/Members/wangxuefei.jpg",
+    alt: { en: "Xuefei Wang", zh: "王雪飞" },
+    name: { en: "Xuefei Wang", zh: "王雪飞" },
+    statusBadge: { en: "PhD · Year 1", zh: "博士一年级" },
+    affiliation: {
+      en: "Guixiang Li Laboratory · Southeast University",
+      zh: "功能光电实验室 · 东南大学"
+    },
+    sideNotes: {
+      heading: { en: "More about me", zh: "更多关于我" },
+      paras: [
+        {
+          en: "Born in April 1997, from Dalian, Liaoning.",
+          zh: "1997 年 4 月生，辽宁大连人。"
+        }
+      ]
+    },
+    background: {
+      title: { en: "Background", zh: "教育经历" },
+      text: {
+        en: "<strong>Undergraduate studies</strong>, Shenyang University of Technology<br/><strong>Master's studies</strong>, Yanshan University",
+        zh: "沈阳工业大学 · 本科<br/>燕山大学 · 硕士"
+      }
+    },
+    hobbies: {
+      en: ["Swimming", "Traveling"],
+      zh: ["游泳", "旅游"]
+    },
+    statement: {
+      title: { en: "Personal Statement", zh: "个人陈述" },
+      text: {
+        en: "I pay close attention to detail, though I can be a little absent-minded at times.",
+        zh: "细心中又有些大条。"
+      }
+    },
+    motto: {
+      en: "“The best time to plant a tree was ten years ago. The next best time is now.”",
+      zh: "“种一棵树，最好的时候是十年前和现在。”"
+    },
+    research: {
+      title: { en: "Research Direction", zh: "研究方向" },
+      text: {
+        en: "How crosslinkable molecules at the interfaces of inverted perovskite solar cells help relieve stress and improve vibration resistance.",
+        zh: "可交联界面分子调控倒置钙钛矿太阳能电池界面应力缓冲与抗振动机制"
+      }
+    }
+  },
+
   liuchao: {
     slug: "liuchao",
     portrait: "/img/Members/liuchao.png",
