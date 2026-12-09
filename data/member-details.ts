@@ -775,7 +775,7 @@ export const memberDetails: Record<string, MemberDetail> = {
 
   lixinru: {
     slug: "lixinru",
-    portrait: "/img/Members/lixinru.jpg",
+    portrait: "/img/Members/lixinru1.jpg",
     alt: { en: "Xinru Li", zh: "李心如" },
     name: { en: "Xinru Li", zh: "李心如" },
     statusBadge: { en: "Master's · Year 2", zh: "硕士二年级" },

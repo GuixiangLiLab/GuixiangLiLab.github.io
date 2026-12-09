@@ -2,6 +2,7 @@
 /**
  * 通用组件，顶部标识和导航栏
  */
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useRef, useState, Suspense } from "react";
@@ -84,14 +85,31 @@ function HeaderInner() {
       <div className="container-fluid bg-primary text-white pt-4 pb-3 d-none d-lg-flex">
         <div className="container pb-2">
           <div className="d-flex align-items-center justify-content-between">
-            <div className="d-flex align-items-center">
-              {/* 左侧校徽区 */}
-              <div className="brand-logos d-flex align-items-center me-4">
-                <img src="/img/Southeast_University_Emblem.png" alt="Southeast University Emblem" className="brand-logo me-2" />
-                <img src="/img/Material_Emblem.png" alt="Material Emblem" className="brand-logo" />
+            <div className="brand-identity d-flex align-items-center">
+              <div className="brand-logos d-flex align-items-center gap-2 me-4">
+                <Image
+                  src="/img/Southeast_University_Emblem.png"
+                  alt="Southeast University Emblem"
+                  width={1498}
+                  height={1480}
+                  className="brand-logo"
+                />
+                <Image
+                  src="/img/Material_Emblem.png"
+                  alt="Material Emblem"
+                  width={535}
+                  height={531}
+                  className="brand-logo"
+                />
+                <Image
+                  src="/img/FSO_Emblem.svg"
+                  width={100}
+                  height={82}
+                  alt={lang === "zh" ? "功能半导体与光电器件课题组" : "Functional Semiconductors and Optoelectronics Group"}
+                  className="brand-logo"
+                />
               </div>
 
-              {/* 原有品牌名称 */}
               <Link href={L("/")} className="h1 text-warning mb-0 display-1 display-header-brand">
                 {t("brand.primary")}
                 <span className="text-white">{t("brand.secondary")}</span>
@@ -113,7 +131,7 @@ function HeaderInner() {
 
       {/* Navbar */}
       <nav
-        ref={navRef as any}
+        ref={navRef}
         className={[
           "navbar", "navbar-expand-lg", "navbar-light", "bg-white", "py-lg-0", "px-lg-3", "site-navbar",
           isFixed ? "site-navbar--fixed" : "site-navbar--normal",
