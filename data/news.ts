@@ -24,6 +24,16 @@ function sortByDateDesc(a: NewsItem, b: NewsItem) {
 
 export const news: NewsItem[] = [
   {
+    id: "2026-12-02-qixia-autumn-outing",
+    slug: "2026-12-02-qixia-autumn-outing",
+    cover: "/img/News/20261202_qixia_autumn_outing/group.webp",
+    title: {
+      en: "Red Maples and a Campground Barbecue | Our Autumn Outing to Qixia Mountain",
+      zh: "一路枫红，一炉烟火 | 课题组栖霞山秋季团建圆满落幕"
+    },
+    date: "2026.12.02"
+  },
+  {
     id: "2026-11-25-lgx-pnas",
     slug: "2026-11-25-lgx-pnas",
     cover: "/img/News/20261125_lgx_pnas/figure-1.png",
